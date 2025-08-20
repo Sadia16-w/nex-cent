@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=DM+Serif+Text:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+font-family: "Inter", sans-serif;
+color: black;
+
+}
+nav{
+    padding: 30px 0;
+}
+
+.container{
+
+max-width: 1440px;
+margin: auto;
+
+}
+
+.row{
+
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav .logo{
+    width: 20%;
+}
+nav .menu{
+    width: 60%;
+    text-align: center;
+}
+
+nav .btns {
+    width: 10%;
+    text-align: center;
+    background-color: rgb(145, 244, 170);
+    
+
+}
+nav .menu a{
+    margin: 0 25px;
+}
